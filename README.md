@@ -51,7 +51,7 @@ Some repositories may be stable; others are explicitly exploratory.
 
 ## Want a seat at the table?
 
-Fork whatever you need or find useful — GPL-3 allows it.
+Fork whatever you need or find useful — GPL-3 and MPL-2.0 allow it.
 Reuse, adapt, break, rebuild.
 
 ## Feedback and collaboration
