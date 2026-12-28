@@ -34,7 +34,7 @@
 **TabErrans** is a collection of open repositories dedicated to the creation of **digital research infrastructure**.
 It is just one drop in an infinite ocean of repositories, but also one more page in the Library of Alexandria.
 
-At present, TabErrans can be understood as a shared workspace for developing **scientific software**, experimental tools, and supporting infrastructure, as well as for facilitating the use and integration of third-party tools. All repositories are released under **GPL-3**, ensuring openness, transparency, and the freedom to study, modify, and reuse the work.
+At present, TabErrans can be understood as a shared workspace for developing **scientific software**, experimental tools, and supporting infrastructure, as well as for facilitating the use and integration of third-party tools. All repositories are released under **GPL-3.0** or **MPL 2.0**, ensuring openness, transparency, and the freedom to study, modify, and reuse the work.
 
 This is not a product, a startup, or a finished framework.
 It is a **table** where people sit, think, build, and learn together.
